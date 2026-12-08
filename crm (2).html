@@ -1,0 +1,119 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CRM &amp; Marketing Automation — Raghav Gupta</title>
+<meta name="description" content="CRM and marketing automation portfolio by Raghav Gupta: interactive simulated customer journey, campaign creatives and channels.">
+<style>
+:root{--n:#10152B;--p:#F2A2C7;--t:#D8DCEC;--c:#1a2142}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--n);color:#fff;font:16px/1.6 system-ui,"Segoe UI",Arial,sans-serif;overflow-x:hidden}
+a{color:var(--p)}:focus-visible{outline:3px solid var(--p);outline-offset:3px}
+nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:12px 5vw;background:#10152Bcc;backdrop-filter:blur(8px)}
+nav b{letter-spacing:.1em}nav div{display:flex;gap:16px;font-size:14px}nav a{color:var(--t);text-decoration:none}nav a:hover,nav a[aria-current]{color:var(--p)}
+@media(max-width:600px){nav div a:nth-child(n+3){display:none}}
+#hero{min-height:88vh;display:flex;flex-direction:column;justify-content:center;max-width:1100px;margin:auto;padding:110px 6vw 40px}
+#hero h1{font-size:clamp(3.4rem,16vw,11rem);line-height:.9;font-weight:900;letter-spacing:-.04em}#hero h1 span{color:var(--p)}
+#hero h2{font-size:clamp(1.1rem,3vw,1.7rem);color:var(--p);margin:18px 0 10px}#hero p{color:var(--t);max-width:560px;font-size:1.1rem}
+.btn{display:inline-block;margin-top:26px;padding:12px 24px;border-radius:99px;border:2px solid var(--p);color:var(--p);font-weight:800;text-decoration:none;transition:.25s}.btn:hover{background:var(--p);color:var(--n)}
+.btn.f{background:var(--p);color:var(--n);padding:16px 34px;font-size:1.05rem}.btn.f:hover{transform:translateY(-3px) scale(1.03)}
+section{padding:9vh 6vw 4vh;max-width:1100px;margin:auto}
+section h2.t{font-size:clamp(2rem,7vw,4.2rem);line-height:1;letter-spacing:-.03em;margin-bottom:.35em}h2.t em{color:var(--p);font-style:normal}
+.k{color:var(--p);font-weight:800;letter-spacing:.14em;font-size:.78rem;text-transform:uppercase;margin-bottom:8px}
+section>p{color:var(--t);max-width:680px;margin-bottom:22px}
+figure{margin:0}.shot{display:block;width:100%;padding:0;border:1px solid #ffffff26;border-radius:16px;background:#fff;overflow:hidden;cursor:zoom-in;transition:transform .3s,border-color .3s}.shot:hover{transform:translateY(-4px);border-color:var(--p)}.shot img{display:block;width:100%;height:auto}
+.shot.miss{background:var(--c);color:var(--t);padding:40px;text-align:center;cursor:default}
+figcaption{color:var(--t);font-size:13px;margin-top:8px}
+.note{border-left:4px solid var(--p);background:var(--c);border-radius:0 14px 14px 0;padding:12px 16px;color:var(--t);font-size:14px;margin-top:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--c);border:1px solid #ffffff1a;border-radius:18px;padding:22px;color:var(--t);transition:transform .3s,border-color .3s}.card:hover{transform:translateY(-4px);border-color:var(--p)}
+.card h3{color:#fff;margin-bottom:6px}.card small{display:block;margin-top:12px;color:var(--p);font-weight:700;font-size:13px}
+.cta{text-align:center;padding:10vh 6vw}.cta p{color:var(--t);margin-bottom:6px}
+.rv{opacity:0;transform:translateY(40px);transition:1s}.rv.in{opacity:1;transform:none}
+footer{text-align:center;color:var(--t);padding:30px 6vw 40px;font-size:14px;border-top:1px solid #ffffff14;margin-top:20px}footer a{margin:0 10px;text-decoration:none}
+.lb{position:fixed;inset:0;z-index:50;background:#0a0d1ef2;display:flex;align-items:center;justify-content:center;padding:16px;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}.lb.show{opacity:1;visibility:visible}
+.lb img{max-width:100%;max-height:88vh;border-radius:10px;background:#fff;transform:scale(.96);transition:transform .35s}.lb.show img{transform:none}
+.lb button{position:absolute;top:14px;right:14px;width:42px;height:42px;border-radius:50%;border:0;background:var(--p);color:var(--n);font-size:22px;font-weight:900;cursor:pointer}
+@media(prefers-reduced-motion:reduce){*{transition-duration:.01s!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+
+.demo{background:var(--c);border:1px solid #ffffff1a;border-radius:22px;padding:22px;margin-top:10px}
+.tag{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--p);border:1px solid var(--p);border-radius:99px;padding:5px 12px;margin-bottom:16px}
+.pbar{height:6px;border-radius:9px;background:#ffffff1f;overflow:hidden;margin:6px 0 18px}.pbar i{display:block;height:100%;width:0;background:var(--p);border-radius:9px}
+.stages{display:grid;grid-template-columns:repeat(8,1fr);gap:8px;margin-bottom:20px}
+.stg{font:inherit;color:var(--t);background:#ffffff0d;border:1px solid #ffffff1f;border-radius:14px;padding:10px 6px;cursor:pointer;text-align:center;font-size:12px;line-height:1.25;transition:.3s}
+.stg b{display:grid;place-items:center;width:30px;height:30px;margin:0 auto 6px;border-radius:50%;background:#ffffff1f;color:#fff;font-size:13px;transition:.3s}
+.stg:hover{border-color:var(--p);transform:translateY(-3px)}.stg.done b{background:#ffffff40}.stg.on{border-color:var(--p);color:#fff;background:#f2a2c71f}.stg.on b{background:var(--p);color:var(--n);transform:scale(1.15);box-shadow:0 0 0 6px #f2a2c733}
+.det{display:grid;grid-template-columns:1fr 1fr;gap:16px;animation:fi .5s}@keyframes fi{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.det h3{font-size:1.5rem;grid-column:1/-1;color:#fff}.det h3 small{color:var(--p);font-size:.8rem;letter-spacing:.12em;margin-right:8px}
+.det dl{margin:0;color:var(--t)}.det dt{color:var(--p);font-size:.75rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin-top:10px}.det dd{margin:2px 0 0}
+.msg{background:var(--n);border:1px dashed #ffffff40;border-radius:16px;padding:16px;color:#fff;font-style:italic;align-self:start}.msg span{display:block;font-style:normal;color:var(--t);font-size:12px;margin-bottom:6px}
+.ctl{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 14px}.ctl .btn{margin:0;padding:9px 20px;font:inherit;font-weight:800;background:none;cursor:pointer}.ctl .btn:hover{background:var(--p);color:var(--n)}
+.show2{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:16px;align-items:start}
+.em{border:1px solid #ffffff26;border-radius:16px;overflow:hidden;background:#fff}.em iframe{width:100%;height:520px;border:0;display:block}
+.emh{display:flex;justify-content:space-between;align-items:center;gap:8px;background:var(--c);color:var(--t);padding:10px 14px;font-size:13px}.emh button{font:inherit;font-weight:800;color:var(--n);background:var(--p);border:0;border-radius:99px;padding:5px 14px;cursor:pointer}
+.lb iframe{width:min(760px,100%);height:88vh;border:0;border-radius:10px;background:#fff}
+.ch .ic{width:44px;height:44px;border-radius:12px;background:var(--p);display:grid;place-items:center;margin-bottom:12px}.ch svg{width:24px;height:24px;stroke:var(--n);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:900px){.stages{grid-template-columns:repeat(4,1fr)}.show2{grid-template-columns:1fr 1fr}.em{grid-column:1/-1}}
+@media(max-width:600px){.stages{grid-template-columns:repeat(2,1fr)}.det,.show2{grid-template-columns:1fr}.demo{padding:16px}}
+</style></head><body>
+<nav><b>RG</b><div><a href="index.html">Portfolio</a><a href="crm.html" aria-current="page">CRM</a><a href="google-ads.html">Google Ads</a><a href="meta-ads-standalone.html">Meta Ads</a></div></nav>
+<header id="hero"><h1>C<span>RM</span></h1><h2>CRM &amp; Marketing Automation</h2><p>Creating meaningful customer experiences through multi-channel communication, campaign execution and customer journey planning.</p><div><a class="btn" href="index.html">← Back to Portfolio</a></div></header>
+
+<section class="rv" id="journey"><div class="k">01 · Journey</div><h2 class="t">Interactive Customer <em>Journey</em></h2>
+<p>A step-by-step view of how a customer can move from signup to retention. Let it play, or choose any stage.</p>
+<div class="demo"><span class="tag">Interactive Portfolio Demo · Simulated Customer Journey</span>
+<div class="ctl"><button class="btn" id="pp" type="button">Pause</button><button class="btn" id="rp" type="button">Replay</button></div>
+<div class="pbar" role="progressbar" aria-label="Journey progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="pb"></i></div>
+<div class="stages" id="stages"></div><div class="det" id="det" aria-live="polite"></div></div>
+<div class="note">This journey and every sample message are illustrative. They are not actual SmartKeeda campaign messages or a live automation.</div></section>
+
+<section class="rv" id="creatives"><div class="k">02 · Creatives</div><h2 class="t">Campaign Creative <em>Showcase</em></h2>
+<p>Original creatives from my work: an email, and two promotional creatives relevant to my App Push and Web Push work. Click to enlarge.</p>
+<div class="show2">
+<div><div class="em"><div class="emh"><span>Email preview · Speed Drills</span><button type="button" id="emx">Enlarge</button></div><div id="emb"></div></div><figcaption>Original HTML email, shown as a preview (not source code).</figcaption></div>
+<figure id="f1"></figure><figure id="f2"></figure></div>
+<div class="note">These are original creatives. No performance figures are claimed for them.</div></section>
+
+<section class="rv" id="channels"><div class="k">03 · Channels</div><h2 class="t">Marketing <em>Channels</em></h2>
+<p>The communication channels I work with or have exposure to.</p><div class="grid"><div class="card ch"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div><h3>Email</h3>Newsletters, lifecycle and promotional emails.</div><div class="card ch"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg></div><h3>SMS</h3>Short, direct text messages.</div><div class="card ch"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div><h3>App Push</h3>Notifications inside a mobile app.</div><div class="card ch"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></div><h3>Web Push</h3>Browser notifications for site visitors.</div><div class="card ch"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/></svg></div><h3>WhatsApp</h3>Conversational messages on WhatsApp.</div><div class="card ch"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M8 9h8M8 13h5"/></svg></div><h3>RCS</h3>Rich, interactive messages in the messaging app.</div></div></section>
+
+<section class="cta rv"><p>Want to see my ad work?</p><a class="btn f" href="meta-ads-standalone.html">VIEW META ADS →</a></section>
+<footer><a href="index.html">← Back to Portfolio</a><a href="google-ads.html">Google Ads</a><a href="meta-ads-standalone.html">Meta Ads</a></footer>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Enlarged creative"><button type="button" aria-label="Close">×</button><div id="lbc"></div></div>
+<script>
+(function(){
+var S=[["Customer Signup","A visitor creates an account on the website or app.","Signup completed","Email","Welcome aboard! Your account is ready. Start exploring."],
+["Welcome Email","The first message introduces the brand and what to do next.","Sent after signup","Email","Hi there, welcome! Here are three ways to get started."],
+["Product Viewed","The customer browses a product or topic page.","Product page viewed","Web / App (event tracked)","Event recorded. This tracked action can power the next message."],
+["App Push / Web Push","A timely notification brings the customer back to what they viewed.","Viewed item, no action after a set time","App Push / Web Push","Still thinking it over? Pick up where you left off."],
+["Add to Cart","The customer adds an item to the cart.","Cart updated","Web / App (event tracked)","Item added. A cart event now starts the reminder timer."],
+["Abandoned Cart Reminder","A reminder for a cart left without checkout.","Cart idle for a set time","Email / Push / WhatsApp","You left something behind. Your cart is waiting."],
+["Purchase Confirmation","A confirmation once the order is placed.","Order completed","Email / SMS","Thank you! Your order is confirmed."],
+["Customer Retention","Follow-ups that keep the customer engaged after buying.","Time since last purchase or activity","Email / Push / WhatsApp","It has been a while. Here is something new for you."]];
+var T=4500,i=0,play=true,t0=performance.now(),el=document.getElementById("stages"),det=document.getElementById("det"),pb=document.getElementById("pb"),pp=document.getElementById("pp"),bar=pb.parentNode;
+S.forEach(function(s,n){var b=document.createElement("button");b.type="button";b.className="stg";b.innerHTML="<b>"+(n+1)+"</b>"+s[0];b.onclick=function(){go(n)};el.appendChild(b)});
+function render(){[].forEach.call(el.children,function(b,n){b.className="stg"+(n===i?" on":n<i?" done":"");b.setAttribute("aria-current",n===i?"step":"false")});
+var s=S[i];det.innerHTML="";var h=document.createElement("h3");h.innerHTML="<small>STAGE "+(i+1)+" OF 8</small>";h.appendChild(document.createTextNode(s[0]));
+var d=document.createElement("dl");[["What happens",s[1]],["Trigger",s[2]],["Channel",s[3]]].forEach(function(r){var a=document.createElement("dt");a.textContent=r[0];var b=document.createElement("dd");b.textContent=r[1];d.appendChild(a);d.appendChild(b)});
+var m=document.createElement("div");m.className="msg";var sp=document.createElement("span");sp.textContent="Sample message (illustrative)";m.appendChild(sp);m.appendChild(document.createTextNode("“"+s[4]+"”"));
+det.appendChild(h);det.appendChild(d);det.appendChild(m)}
+function go(n){i=n;t0=performance.now();render();draw(0)}
+function draw(p){var v=Math.round(((i+p)/8)*100);pb.style.width=v+"%";bar.setAttribute("aria-valuenow",v)}
+function tick(now){if(play){var p=Math.min((now-t0)/T,1);draw(p);if(p>=1){if(i<7){go(i+1)}else{play=false;pp.textContent="Play";draw(1)}}}requestAnimationFrame(tick)}
+pp.onclick=function(){if(play){play=false;pp.textContent="Play";pausedAt=performance.now()-t0}else{if(i===7&&pb.style.width==="100%"){go(0)}else{t0=performance.now()-pausedAt}play=true;pp.textContent="Pause"}};var pausedAt=0;
+document.getElementById("rp").onclick=function(){play=true;pp.textContent="Pause";go(0)};
+if(matchMedia("(prefers-reduced-motion:reduce)").matches){T=7000}
+render();requestAnimationFrame(tick);
+// creatives
+var B="crm-assets/",EM="final speeddrills-email 8hrs.html",I1="30 min.jpg",I2="Master Each Topic Study Poster (1).png";
+function miss(n){var d=document.createElement("div");d.className="shot miss";d.textContent="Asset not added yet: "+n;return d}
+function img(id,f,alt){var c=document.getElementById(id),b=document.createElement("button");b.type="button";b.className="shot";var im=new Image();im.alt=alt;im.loading="lazy";im.src=B+encodeURI(f);
+im.onerror=function(){c.replaceChild(miss(f),b)};b.appendChild(im);b.onclick=function(){lb('<img src="'+im.src+'" alt="'+alt+'">')};c.appendChild(b);var fc=document.createElement("figcaption");fc.textContent=alt+" · Click to enlarge.";c.appendChild(fc)}
+img("f1",I1,"Original promotional campaign creative");img("f2",I2,"Original study poster campaign creative");
+var eu=B+encodeURI(EM),eb=document.getElementById("emb");
+function mkIf(){var f=document.createElement("iframe");f.title="Email preview";f.setAttribute("sandbox","");f.src=eu;return f}
+fetch(eu,{method:"HEAD"}).then(function(r){if(!r.ok)throw 0;eb.appendChild(mkIf())}).catch(function(){var m=miss(EM);m.style.borderRadius="0";eb.appendChild(m);document.getElementById("emx").hidden=true});
+document.getElementById("emx").onclick=function(){var c=document.getElementById("lbc");c.innerHTML="";c.appendChild(mkIf());show()};
+var L=document.getElementById("lb");function show(){L.classList.add("show");document.body.style.overflow="hidden"}
+function lb(h){document.getElementById("lbc").innerHTML=h;show()}
+function hide(){L.classList.remove("show");document.body.style.overflow="";document.getElementById("lbc").innerHTML=""}
+L.querySelector("button").onclick=hide;L.onclick=function(e){if(e.target===L)hide()};addEventListener("keydown",function(e){if(e.key==="Escape")hide()});
+var io=new IntersectionObserver(function(a){a.forEach(function(x){if(x.isIntersecting)x.target.classList.add("in")})},{threshold:.1});document.querySelectorAll(".rv").forEach(function(e){io.observe(e)});
+})();
+</script></body></html>
