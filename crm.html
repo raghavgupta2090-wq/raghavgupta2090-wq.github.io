@@ -101,7 +101,7 @@ document.getElementById("rp").onclick=function(){play=true;pp.textContent="Pause
 if(matchMedia("(prefers-reduced-motion:reduce)").matches){T=7000}
 render();requestAnimationFrame(tick);
 // creatives
-var B="crm-assets/",EM="final speeddrills-email 8hrs.html",I1="30 min.jpg",I2="Master Each Topic Study Poster (1).png";
+var B="./crm-assets/",EM="final speeddrills-email 8hrs.html",I1="push-creative-1.jpg.jpg",I2="push-creative-2.png.png";
 function miss(n){var d=document.createElement("div");d.className="shot miss";d.textContent="Asset not added yet: "+n;return d}
 function img(id,f,alt){var c=document.getElementById(id),b=document.createElement("button");b.type="button";b.className="shot";var im=new Image();im.alt=alt;im.loading="lazy";im.src=B+encodeURI(f);
 im.onerror=function(){c.replaceChild(miss(f),b)};b.appendChild(im);b.onclick=function(){lb('<img src="'+im.src+'" alt="'+alt+'">')};c.appendChild(b);var fc=document.createElement("figcaption");fc.textContent=alt+" · Click to enlarge.";c.appendChild(fc)}
